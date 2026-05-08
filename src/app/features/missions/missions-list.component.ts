@@ -1,12 +1,13 @@
+import { DecimalPipe } from '@angular/common';
 import { ChangeDetectionStrategy, Component, OnInit, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Router, RouterLink } from '@angular/router';
+import { Router } from '@angular/router';
 import { Mission, MissionsService } from '../../core/services/api.services';
 
 @Component({
   selector: 'adv-missions-list',
   standalone: true,
-  imports: [FormsModule, RouterLink],
+  imports: [FormsModule, DecimalPipe],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <header>
