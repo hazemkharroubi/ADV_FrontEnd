@@ -25,6 +25,26 @@ export const routes: Routes = [
         loadComponent: () => import('./features/missions/missions-list.component').then(m => m.MissionsListComponent)
       },
       {
+        path: 'factures',
+        loadComponent: () => import('./features/factures/factures-list.component').then(m => m.FacturesListComponent)
+      },
+      {
+        path: 'factures/new',
+        loadComponent: () => import('./features/factures/facture-form.component').then(m => m.FactureFormComponent)
+      },
+      {
+        path: 'factures/:id',
+        loadComponent: () => import('./features/factures/facture-detail.component').then(m => m.FactureDetailComponent)
+      },
+      {
+        path: 'pva',
+        loadComponent: () => import('./features/pva/pva-list.component').then(m => m.PvaListComponent)
+      },
+      {
+        path: 'pva/:id',
+        loadComponent: () => import('./features/pva/pva-detail.component').then(m => m.PvaDetailComponent)
+      },
+      {
         path: 'cra/:id',
         loadComponent: () => import('./features/cra/cra-saisie.component').then(m => m.CraSaisieComponent)
       }

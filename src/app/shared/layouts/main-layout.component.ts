@@ -17,6 +17,8 @@ import { AuthService } from '../../core/auth/auth.service';
           <a routerLink="/dashboard" routerLinkActive="active">📊 Dashboard</a>
           <a routerLink="/societes" routerLinkActive="active">🏢 Sociétés</a>
           <a routerLink="/missions" routerLinkActive="active">📋 Missions</a>
+          <a routerLink="/factures" routerLinkActive="active">🧾 Factures</a>
+          <a routerLink="/pva" routerLinkActive="active">📝 PVA</a>
         </nav>
         <div class="user-block">
           <div class="user-info">
